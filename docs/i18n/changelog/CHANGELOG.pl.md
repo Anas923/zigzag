@@ -4,6 +4,9 @@ To informacje o wersjach Zigzag po polsku, przetłumaczone z CHANGELOG.md. Aplik
 
 ## [Unreleased]
 
+### Naprawiono
+- „Drukuj…” i „Eksportuj jako PDF…” nie powodują już nieoczekiwanego zamknięcia Zigzag, gdy strona kończy się drukować lub zapisywać. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### Nowe

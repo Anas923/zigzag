@@ -1929,7 +1929,7 @@ final class PinMark: NSView {
 
     required init?(coder: NSCoder) { fatalError() }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
     override func hitTest(_ point: NSPoint) -> NSView? { nil }
 }
 
@@ -2057,7 +2057,7 @@ final class PanelGroup: NSView {
     var topSlack: CGFloat { rows.first?.topSlack ?? 0 }
     var bottomSlack: CGFloat { rows.last?.bottomSlack(for: bounds.width) ?? 0 }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     override func layout() {
         super.layout()
@@ -2144,7 +2144,7 @@ final class PanelRow: NSView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     #if DEBUG
     /// The line under its name while it shows, and its control.
@@ -2513,7 +2513,7 @@ final class ZoomStepper: NSView, NSTextFieldDelegate {
 
     required init?(coder: NSCoder) { fatalError() }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     override var intrinsicContentSize: NSSize {
         NSSize(width: Tokens.Metric.compactIconButton * 2 + percentWidth, height: Tokens.Page.controlHeight)
@@ -2867,7 +2867,7 @@ final class PanelPageHeader: NSView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     override func layout() {
         super.layout()

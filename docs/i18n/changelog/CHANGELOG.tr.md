@@ -4,6 +4,9 @@ Bunlar Zigzag’in CHANGELOG.md’den çevrilen Türkçe sürüm notlarıdır. U
 
 ## [Unreleased]
 
+### Düzeltmeler
+- “Yazdır…” ve “PDF Olarak Dışa Aktar…”, sayfanın yazdırılması veya kaydedilmesi bittiğinde artık Zigzag’in beklenmedik şekilde kapanmasına yol açmıyor. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### Yeni Özellikler

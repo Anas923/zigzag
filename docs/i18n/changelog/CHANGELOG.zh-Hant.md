@@ -9,6 +9,9 @@
 
 ## [Unreleased]
 
+### 修正
+- 使用「列印…」和「匯出為 PDF…」時，頁面列印或儲存完成後 Zigzag 不會再意外結束。 ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### 新功能

@@ -5,6 +5,9 @@ Every release of Zigzag, newest first. The app shows the notes for the version y
 
 ## [Unreleased]
 
+### Fixed
+- Print… and Export as PDF… no longer make Zigzag quit unexpectedly as the page finishes printing or saving. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### New

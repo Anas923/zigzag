@@ -4,6 +4,9 @@ Das sind die Versionshinweise von Zigzag auf Deutsch, übersetzt aus CHANGELOG.m
 
 ## [Unreleased]
 
+### Behoben
+- „Drucken …“ und „Als PDF exportieren …“ beenden Zigzag nicht mehr unerwartet, wenn die Seite fertig gedruckt oder gesichert ist. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### Neu

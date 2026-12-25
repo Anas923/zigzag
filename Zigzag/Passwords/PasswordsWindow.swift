@@ -164,7 +164,7 @@ final class PasswordsView: NSView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
     override var wantsUpdateLayer: Bool { true }
     override func updateLayer() {
         layer?.backgroundColor = cgColor(Tokens.Color.surface)
@@ -554,7 +554,7 @@ private final class PageEmptyView: NSView {
     private let markHolder = NSView()
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     override func viewDidChangeEffectiveAppearance() {
         super.viewDidChangeEffectiveAppearance()
@@ -633,7 +633,7 @@ private final class SiteRow: InteractiveView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     /// Chosen by a click, the card moves to it; on a rebuilt list it's simply there.
     func setSelected(_ selected: Bool, animated: Bool) {
@@ -726,7 +726,7 @@ private final class DetailView: NSView, NSTextFieldDelegate {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     func show(_ credential: Credential?, isWeak: Bool = false, isReused: Bool = false) {
         if credential?.id != self.credential?.id { revealed = nil; if isEditing { endEditing() } }
@@ -1049,7 +1049,7 @@ private final class FieldRow: NSView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     override func layout() {
         super.layout()
@@ -1089,7 +1089,7 @@ private final class WarningBanner: NSView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     func set(_ message: String, color: NSColor, symbol: String = "exclamationmark.triangle.fill") {
         text.stringValue = message

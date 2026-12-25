@@ -4,6 +4,9 @@ ZigzagのリリースノートをCHANGELOG.mdから日本語に翻訳したも�
 
 ## [Unreleased]
 
+### 修正
+- 「プリント…」や「PDFとして書き出す…」で、ページのプリントや保存が終わるときにZigzagが予期せず終了することがなくなりました。 ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### 新機能

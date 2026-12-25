@@ -1391,7 +1391,7 @@ final class AutofillRow: InteractiveView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     #if DEBUG
     var debugName: String { name.stringValue }

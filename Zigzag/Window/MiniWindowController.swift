@@ -2350,7 +2350,7 @@ final class MiniStripView: NSView {
 
     required init?(coder: NSCoder) { fatalError() }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
     override var mouseDownCanMoveWindow: Bool { true }
 
     func refreshColors() { [spaceChip, title, openButton].forEach { $0.stateDidChange(animated: false) } }

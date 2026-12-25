@@ -4,6 +4,9 @@ Estas são as notas de versão do Zigzag em português do Brasil, traduzidas do 
 
 ## [Unreleased]
 
+### Corrigido
+- “Imprimir…” e “Exportar como PDF…” não fazem mais o Zigzag fechar inesperadamente quando a página termina de ser impressa ou salva. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### Novo

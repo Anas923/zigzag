@@ -192,7 +192,7 @@ final class AddressField: NSView, FormSheetSizing {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     func show(_ found: SiteSearches.Detected?) {
         detected = found
@@ -241,7 +241,7 @@ final class AddressField: NSView, FormSheetSizing {
         }
 
         required init?(coder: NSCoder) { fatalError() }
-        override var isFlipped: Bool { true }
+        nonisolated override var isFlipped: Bool { true }
         override var intrinsicContentSize: NSSize { NSSize(width: ceil(label.inkWidth) + Tokens.Space.x2 * 2, height: Pill.height) }
 
         override func layout() {
@@ -285,7 +285,7 @@ final class SearchExample: NSView, FormSheetSizing {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
     func height(for width: CGFloat) -> CGFloat { Self.height }
     override var wantsUpdateLayer: Bool { true }
     override func updateLayer() { layer?.backgroundColor = cgColor(Tokens.Color.fieldFill) }

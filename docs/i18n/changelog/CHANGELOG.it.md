@@ -4,6 +4,9 @@ Queste sono le note di rilascio di Zigzag in italiano, tradotte da CHANGELOG.md.
 
 ## [Unreleased]
 
+### Correzioni
+- “Stampa…” ed “Esporta come PDF…” non chiudono più Zigzag in modo imprevisto quando la pagina ha finito di essere stampata o salvata. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### Novità

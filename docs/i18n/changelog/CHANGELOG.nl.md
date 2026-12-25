@@ -4,6 +4,9 @@ Dit zijn de release notes van Zigzag in het Nederlands, vertaald uit CHANGELOG.m
 
 ## [Unreleased]
 
+### Opgelost
+- ‘Druk af…’ en ‘Exporteer als pdf…’ laten Zigzag niet meer onverwacht stoppen als de pagina klaar is met afdrukken of bewaren. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### Nieuw

@@ -178,7 +178,7 @@ final class ExportChoice: NSView, FormSheetSizing {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     private static var textX: CGFloat { Checkbox.side + Checkbox.gap }
     private func detailWidth(_ width: CGFloat) -> CGFloat { width - Self.textX + Label.inset * 2 }
@@ -212,7 +212,7 @@ final class ExportPasswordsRow: NSView, FormSheetSizing {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     private var textX: CGFloat { Checkbox.side + Checkbox.gap }
     private func textWidth(_ width: CGFloat) -> CGFloat { width - textX - Tokens.Space.x3 - button.fittingWidth + Label.inset * 2 }

@@ -4,6 +4,9 @@ Estas son las notas de versión de Zigzag en español, traducidas de CHANGELOG.m
 
 ## [Unreleased]
 
+### Correcciones
+- «Imprimir…» y «Exportar como PDF…» ya no hacen que Zigzag se cierre inesperadamente cuando la página termina de imprimirse o guardarse. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### Nuevo

@@ -4,6 +4,9 @@ CHANGELOG.md를 한국어로 옮긴 Zigzag의 릴리스 노트입니다. 앱에�
 
 ## [Unreleased]
 
+### 수정 사항
+- ‘프린트…’나 ‘PDF로 내보내기…’에서 페이지 프린트나 저장이 끝날 때 Zigzag가 예기치 않게 종료되던 문제를 해결했습니다. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### 새로운 기능

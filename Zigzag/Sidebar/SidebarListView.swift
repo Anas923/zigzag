@@ -271,7 +271,7 @@ final class SidebarListView: NSView {
     /// the section of a drop, can compare it off the main actor.
     nonisolated enum Section { case bookmarks, tabs }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     // MARK: Model
 

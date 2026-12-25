@@ -1013,7 +1013,7 @@ final class EdgeSidebarHost: NSView {
 
     required init?(coder: NSCoder) { fatalError() }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     /// The room beside the card: where a page comes out, and where the new-tab bar opens (#560).
     var roomFrame: NSRect {
@@ -1231,7 +1231,7 @@ final class EdgeAsleepPageView: NSView {
 
     required init?(coder: NSCoder) { fatalError() }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     /// The page is behind another app when it's clicked: the first click counts, anywhere on the card.
     override func acceptsFirstMouse(for event: NSEvent?) -> Bool { onClick != nil }

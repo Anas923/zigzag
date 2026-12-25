@@ -101,7 +101,7 @@ final class SidebarContainer: NSView {
 
     required init?(coder: NSCoder) { fatalError() }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     private var backdrop: CALayer?
     private let dropRing = CALayer()
@@ -4026,7 +4026,7 @@ struct SidebarEdgeReveal: Equatable {
 
 /// A full-size layer for floating UI that lets clicks fall through where it has nothing.
 final class PassthroughView: NSView {
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
 
     override func hitTest(_ point: NSPoint) -> NSView? {
         let hit = super.hitTest(point)
@@ -4096,7 +4096,7 @@ final class SplitDropHint: NSView {
 
     required init?(coder: NSCoder) { fatalError() }
 
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
     override func hitTest(_ point: NSPoint) -> NSView? { nil }
 
     /// Where a pane dragged by its strip would go now (`PaneMove`), in this view's terms; nil while it would stay.
@@ -4320,7 +4320,7 @@ final class EmptySpaceMark: NSView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { false }
+    nonisolated override var isFlipped: Bool { false }
     override func hitTest(_ point: NSPoint) -> NSView? { nil }
     override func viewDidChangeEffectiveAppearance() { super.viewDidChangeEffectiveAppearance(); needsDisplay = true }
     override func layout() { super.layout(); needsDisplay = true }
@@ -4449,7 +4449,7 @@ final class SwipePageView: NSView {
     }
 
     required init?(coder: NSCoder) { fatalError() }
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
     override func hitTest(_ point: NSPoint) -> NSView? { nil }
 
     override func layout() {
@@ -4706,7 +4706,7 @@ struct SwipePane: Equatable {
 /// A split's page in a swipe's picture: the card's ground, the pane's own strip as its card has it (`PageCardView`),
 /// and the page's picture under it, where the page is.
 final class SwipePaneView: NSView {
-    override var isFlipped: Bool { true }
+    nonisolated override var isFlipped: Bool { true }
     /// Where the page is on the card; `page`, its picture, fills it.
     let pageView = NSView()
     let page = CALayer()

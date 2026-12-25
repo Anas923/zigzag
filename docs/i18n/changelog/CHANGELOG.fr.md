@@ -4,6 +4,9 @@ Voici les notes de version de Zigzag en français, traduites de CHANGELOG.md. L�
 
 ## [Unreleased]
 
+### Corrections
+- « Imprimer… » et « Exporter au format PDF… » ne font plus quitter Zigzag de façon inattendue une fois la page imprimée ou enregistrée. ([#1057](https://github.com/ZigaoWang/zigzag/issues/1057))
+
 ## [1.0.1] - 2026-12-20
 
 ### Nouveautés
