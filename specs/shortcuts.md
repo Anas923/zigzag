@@ -75,6 +75,9 @@
   Test: ZoomStepperTests.stepsInAndOutThroughTheLevels
 - ⌘P → print; a PDF prints as itself.
   No test yet.
+- Printing or saving as a PDF finishes even when WebKit draws the window from its print thread.
+  Test: PagePrintingTests.aPageSavesAsAPDFAndSaysSo
+  Test: PagePrintingTests.thePrintThreadReadsAppKitsContentViewGetter
 - ⌘S → Save Page As: a web archive, or the file itself for a PDF, image or text.
   No test yet.
 - ⌘O → pick a file; it opens in a new tab.
